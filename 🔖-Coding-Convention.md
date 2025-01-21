@@ -47,6 +47,17 @@ let ls
 let qs
 ```
 
+**복수를 나타내는 변수명은 단수+`List`를 사용한다**
+```js
+// Bad
+const categories
+const users
+
+// Good
+const categoryList
+const userList
+```
+
 ## 변수
 
 **전역변수 사용을 최대한 지양한다.**
