@@ -22,3 +22,10 @@
 피처 브랜치는 develop에서 생성하여 작업합니다. 
 
 
+## PR Rules
+- 이슈 브랜치에서 작업 후 develop 브랜치로 PR을 요청합니다.
+- 1명 이상 approve 되면, develop 브랜치로 머지합니다.
+
+## Merge Rules
+- feature 브랜치 -> develop 시에는 PR로 fast forward merge
+- develop 브랜치 -> main 머지 시에는 논의하여 배포
