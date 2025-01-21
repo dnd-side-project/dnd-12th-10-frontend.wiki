@@ -9,6 +9,13 @@ const totalCount = 1
 function onClick(){}
 ```
 
+**컴포넌트 및 class 는 [파스칼 케이스](https://en.wiktionary.org/wiki/Pascal_case)를 사용한다.**
+
+```js
+export default function MainComponent() {}
+class ChannelService {}
+```
+
 **정적으로 선언되는 상수는 영문 대문자 [스네이크 케이스](https://en.wikipedia.org/wiki/Snake_case)를 사용한다.**
 
 ```js
